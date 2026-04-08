@@ -1,16 +1,67 @@
-# React + Vite
+# Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+The Clima Scope Weather Dashboard is a web application that provides real-time weather updates for various locations. Built with React and Vite, it offers a modern and responsive user interface.
 
-Currently, two official plugins are available:
+## Features
+- Current weather conditions
+- 5-day weather forecast
+- Search functionality for cities
+- Responsive design for mobile and desktop
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Installation
 
-## React Compiler
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd weather-dashboard/weather-app
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Usage
 
-## Expanding the ESLint configuration
+1. Start the development server:
+   ```bash
+   npm run dev
+   ```
+2. Open your browser and navigate to:
+   ```
+   http://localhost:3000
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Scripts
+- `npm run dev`: Start the development server
+- `npm run build`: Build the application for production
+- `npm run preview`: Preview the production build locally
+
+## Technologies Used
+- React
+- Vite
+- CSS Modules
+
+## Folder Structure
+```
+weather-app/
+├── public/         # Static assets
+├── src/            # Source files
+│   ├── assets/     # Images and other assets
+│   ├── App.jsx     # Main app component
+│   ├── main.jsx    # Entry point
+│   ├── App.css     # Component styles
+│   ├── index.css   # Global styles
+├── package.json    # Project metadata and dependencies
+├── vite.config.js  # Vite configuration
+```
+
+## License
+This project is licensed under the MIT License. See the LICENSE file for details.
+
+## Acknowledgments
+- OpenWeather API for weather data
+- React and Vite communities for their amazing tools and documentation.

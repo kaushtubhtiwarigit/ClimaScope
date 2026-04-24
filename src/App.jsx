@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_KEY = "82af3dfe689e488fbec74918252106";
+const API_KEY = process.env.VITE_API_KEY
 
 function App() {
   const [city, setCity] = useState("");
